@@ -1,16 +1,31 @@
-# Node rules:
-## Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
-.grunt
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
 
-## Dependency directory
-## Commenting this out is preferred by some people, see
-## https://docs.npmjs.com/misc/faq#should-i-check-my-node_modules-folder-into-git
-node_modules
+# Virtual environment
+venv/
+env/
+.venv/
 
-# Book build output
-_book
+# Environment variables
+.env
 
-# eBook build output
-*.epub
-*.mobi
-*.pdf
+# Database
+*.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
